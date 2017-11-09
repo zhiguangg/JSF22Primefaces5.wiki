@@ -7,7 +7,7 @@ Welcome to the JSF22Primefaces5 wiki!
 ## Requirements:
 
    * Java 8
-   * javaee-api version 7.0 (JSF 2.2)
+   * Java EE 7 (JSF 2.2)
    * Maven 3.5.2
    * Primefaces 5.0
    * Eclipse Oxygen Release 4.7.0

@@ -24,4 +24,6 @@ Welcome to the JSF22Primefaces5 wiki!
     7. Run As-> Maven Clean
     8. Run As-> Maven install
     9. Run As-> Run on Server
+    *note: add /faces to query
+
 Project Structure:
